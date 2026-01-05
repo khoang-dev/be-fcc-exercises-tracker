@@ -7,8 +7,11 @@ const createAndSaveExercise = (exercise, done) => {
   });
 };
 
+<<<<<<< HEAD
 // Test 
 
+=======
+>>>>>>> main_test
 const findLogsByUserId = ({ userId, from, to, limit }, done) => {
   let query = Exercise.find({
     userId,
